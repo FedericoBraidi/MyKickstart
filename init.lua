@@ -22,6 +22,9 @@
 
 -- THIS IS FOR 0.12.4
 
+-- Cache compiled Lua modules (faster startup)
+vim.loader.enable()
+
 -- [[ Setting options ]]
 require 'options'
 
